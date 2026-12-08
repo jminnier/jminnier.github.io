@@ -134,5 +134,11 @@ ol.pubs .doi { font-size: .85rem; white-space: nowrap; }
 .section ul li { margin-bottom: .6rem; max-width: 80ch; }
 
 // Software page: titles match course titles
-#software .course h3 a { color: $ink; font-weight: 600; }
-#software .course h3 a:hover { color: $accent; }
+#listing-software .course h3 a { color: $ink; font-weight: 600; }
+#listing-software .course h3 a:hover { color: $accent; }
+
+// Final review: tighter page heads; CV preview hidden on phones
+.pagehead h1 { margin-top: 0; }
+.pagehead + .section > section.level2:first-child,
+.pagehead + .section section.level2:first-of-type { padding-top: 28px; }
+@media (max-width: 700px) { .cv-frame { display: none; } }

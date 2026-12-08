@@ -9,10 +9,10 @@ aliases:
 # Curriculum vitae
 
 ::: {.btns}
-[<i class="bi bi-download"></i> Download CV (PDF, November 2026)](files/CV_Jessica_Minnier_2026_full.pdf){.primary}
+[<i class="bi bi-download"></i> Download CV (PDF, December 2026)](files/CV_Jessica_Minnier_2026_full.pdf){.primary}
 :::
 :::
 
 ::: {.wrap .section}
-<iframe src="files/CV_Jessica_Minnier_2026_full.pdf" title="CV of Jessica Minnier" style="width:100%;height:80vh;border:1px solid #e3e8ee;border-radius:8px"></iframe>
+<iframe class="cv-frame" src="files/CV_Jessica_Minnier_2026_full.pdf" title="CV of Jessica Minnier" style="width:100%;height:80vh;border:1px solid #e3e8ee;border-radius:8px"></iframe>
 :::
