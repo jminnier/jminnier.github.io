@@ -16,6 +16,7 @@ website:
   site-url: https://jessicaminnier.com
   description: "Biostatistician at OHSU: risk prediction, high-dimensional data and open teaching."
   open-graph: true
+  google-analytics: "G-NN3NWZ7Y44"
   navbar:
     background: "#ffffff"
     foreground: "#1f2a37"

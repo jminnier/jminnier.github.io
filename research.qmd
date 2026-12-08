@@ -1,16 +1,56 @@
 ---
-title: "Research"
+pagetitle: "Research | Jessica Minnier, Ph.D."
+description: "Research in risk prediction, high-dimensional omics and EHR data, and cardiovascular and cancer science."
+page-layout: full
 aliases:
   - /research/
   - /research_support/
 ---
 
-My research interests focus on the analysis of high dimensional data including omics data and electronic health record data, and risk prediction models to improve disease screening and prevention. I have made substantial contributions to:
+::: {.wrap .pagehead}
+# Research
 
-- **Statistical methodology** in risk prediction and high dimensional data analysis using machine learning approaches, including regularized regression and kernel machine methods
-- **Analysis of 'omics' data** through genetic risk prediction and association of transcriptomic, proteomic, lipidomic, or metabolomic features with disease and treatment outcomes
-- **Genetic risk prediction of cancer**, including breast cancer risk validation in the Million Veteran Program
-- **Cardiovascular disease risk factors**, including lipid metabolism and atherosclerosis
-- **Data science approaches** including interactive applications (R Shiny) and open-source software for dissemination of research
+My research interests focus on the analysis of high dimensional data including omics data and electronic health record data, and risk prediction models to improve disease screening and prevention.
 
-Beyond traditional statistical collaboration, I have contributed to integrative efforts in data science in the context of public health and medical research by developing machine learning modeling approaches and through non-traditional dissemination of research via interactive applications and open-source software.
+Much of my current work is in cancer. I co-direct Biostatistics & Clinical Trials in the Knight Cancer Institute's [Cancer Data Science Shared Resource](https://www.ohsu.edu/knight-cancer-institute/cancer-data-science-shared-resource), and I am validating an AI breast-cancer risk model in a diverse population of women Veterans ([JSM 2026 slides](https://jminnier-talks.netlify.app/2026_08_JSM_AI_BC/JSM_VA_2026_08.html)).
+:::
+
+::: {.wrap .section}
+## Contributions
+
+::: {.themes}
+**Statistical methodology** in risk prediction and high dimensional data analysis using machine learning approaches, including regularized regression and kernel machine methods.
+
+[[JASA 2011](https://doi.org/10.1198/jasa.2011.tm10382), [JASA 2015](https://doi.org/10.1080/01621459.2014.908778), [Biometrics 2019](https://doi.org/10.1111/biom.12987), [JMLR 2020](https://jmlr.org/papers/v21/19-117.html)]{.refs}
+
+**Analysis of 'omics' data** through genetic risk prediction and association of transcriptomic, proteomic, lipidomic, or metabolomic features with disease and treatment outcomes.
+
+[[Bioinformatics 2017](https://doi.org/10.1093/bioinformatics/btw624), [Mol Cell Proteomics 2017](https://doi.org/10.1074/mcp.m116.065524), [Sci Transl Med 2025](https://doi.org/10.1126/scitranslmed.adq3110)]{.refs}
+
+**Genetic risk prediction of cancer**, including breast cancer risk validation in the Million Veteran Program.
+
+[[JCO Precision Oncology 2021](https://doi.org/10.1200/po.20.00541), [Health Equity 2023](https://doi.org/10.1089/heq.2023.0011), [Am J Hum Genet 2020](https://doi.org/10.1016/j.ajhg.2020.07.006)]{.refs}
+
+**Cardiovascular disease risk factors**, including lipid metabolism and atherosclerosis.
+
+[[Circulation Research 2016](https://doi.org/10.1161/circresaha.116.308811), [JACC 2022](https://doi.org/10.1016/j.jacc.2022.09.027), [JAHA 2026](https://doi.org/10.1161/jaha.125.048864)]{.refs}
+
+**Data science approaches** including interactive applications (R Shiny) and open-source software for dissemination of research.
+
+[[START App](https://kcvi.shinyapps.io/START/), [data equity app](https://minnier.shinyapps.io/equity_regression/), [PeerJ 2017](https://doi.org/10.7717/peerj.3208), [software](shiny.qmd)]{.refs}
+:::
+
+I share methods as software and interactive apps so that collaborators and other researchers can use them directly. [All publications](publications.qmd)
+:::
+
+::: {.wrap .section}
+## Selected current funding
+
+[I am a co-investigator or biostatistician on these projects. The [full CV](files/CV_Jessica_Minnier_2026_full.pdf) lists all grants.]{.lead-line}
+
+- **iPRISM: Imaging-enhanced Prediction of Risk for Sudden cardiac death in HCM.** NIH R01 (PI: Seshadri Balaji), 2025–2029. Biostatistician.
+- **Polygenic risk scores to predict post-traumatic epilepsy in the Million Veteran Program.** Department of Defense CDMRP (PI: Marissa Kellogg), 2025–2028. Co-Investigator.
+- **Proteogenomic characterization of early and late resistance mechanisms in acute myeloid leukemia.** NIH U01 (PIs: Tyner, Druker, Smith, Piehowski), 2022–2027. Co-Investigator.
+- **Patient-specific blood cell reactivity and flow dynamic profiles in transcatheter aortic valve replacement.** NIH R01 (PI: Monica Hinds), 2023–2027. Co-Investigator.
+- **OHSU Knight Cancer Institute Cancer Center Support Grant.** NCI P30 CA069533 (PI: Brian Druker), 2022–2027. Faculty Biostatistician.
+:::

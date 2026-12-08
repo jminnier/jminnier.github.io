@@ -126,3 +126,9 @@ ol.pubs li { padding: 8px 0 8px 6px; line-height: 1.55; font-size: .95rem; color
 ol.pubs li::marker { color: $mute; font-variant-numeric: tabular-nums; font-size: .85rem; }
 ol.pubs li b { color: $ink; }
 ol.pubs .doi { font-size: .85rem; white-space: nowrap; }
+
+// Research page
+.themes { max-width: 72ch; }
+.themes > p { margin-bottom: .2rem; }
+.themes .refs { display: block; font-size: .92rem; margin-bottom: 1.4rem; color: $mute; }
+.section ul li { margin-bottom: .6rem; max-width: 80ch; }
