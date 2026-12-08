@@ -34,6 +34,8 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-search/fuse.min.js"></script>
 <script src="site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-listing/list.min.js"></script>
+<script src="site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
@@ -71,6 +73,35 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-funding .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-order','listing-funder','listing-years','listing-role',{ data: ['index'] },{ data: ['categories'] }],
+      
+      searchColumns: ["listing-title","listing-order","listing-funder","listing-years","listing-role"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-funding'] = new List('listing-funding', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
 <script async="" src="https://www.googletagmanager.com/gtag/js?id=G-NN3NWZ7Y44"></script>
 
 <script type="text/javascript">
@@ -82,6 +113,35 @@ gtag('config', 'G-NN3NWZ7Y44', { 'anonymize_ip': true});
 </script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <meta property="og:title" content="Research | Jessica Minnier, Ph.D.">
 <meta property="og:description" content="Research in risk prediction, high-dimensional omics and EHR data, and cardiovascular and cancer science.">
@@ -175,14 +235,28 @@ gtag('config', 'G-NN3NWZ7Y44', { 'anonymize_ip': true});
 <section id="selected-current-funding" class="level2 wrap">
 <h2 class="anchored" data-anchor-id="selected-current-funding">Selected current funding</h2>
 <p><span class="lead-line">I am a co-investigator or biostatistician on these projects. The <a href="files/CV_Jessica_Minnier_2026_full.pdf">full CV</a> lists all grants.</span></p>
+<div id="listing-funding" class="quarto-listing quarto-listing-container-custom">
 <ul>
-<li><strong>iPRISM: Imaging-enhanced Prediction of Risk for Sudden cardiac death in HCM.</strong> NIH R01 (PI: Seshadri Balaji), 2025–2029. Biostatistician.</li>
-<li><strong>Polygenic risk scores to predict post-traumatic epilepsy in the Million Veteran Program.</strong> Department of Defense CDMRP (PI: Marissa Kellogg), 2025–2028. Co-Investigator.</li>
-<li><strong>Proteogenomic characterization of early and late resistance mechanisms in acute myeloid leukemia.</strong> NIH U01 (PIs: Tyner, Druker, Smith, Piehowski), 2022–2027. Co-Investigator.</li>
-<li><strong>Patient-specific blood cell reactivity and flow dynamic profiles in transcatheter aortic valve replacement.</strong> NIH R01 (PI: Monica Hinds), 2023–2027. Co-Investigator.</li>
-<li><strong>OHSU Knight Cancer Institute Cancer Center Support Grant.</strong> NCI P30 CA069533 (PI: Brian Druker), 2022–2027. Faculty Biostatistician.</li>
+<li data-index="0">
+<strong>iPRISM: Imaging-enhanced Prediction of Risk for Sudden cardiac death in HCM.</strong> NIH R01 (PI: Seshadri Balaji), 2025–2029. Biostatistician.
+</li>
+<li data-index="1">
+<strong>Polygenic risk scores to predict post-traumatic epilepsy in the Million Veteran Program.</strong> Department of Defense CDMRP (PI: Marissa Kellogg), 2025–2028. Co-Investigator.
+</li>
+<li data-index="2">
+<strong>Proteogenomic characterization of early and late resistance mechanisms in acute myeloid leukemia.</strong> NIH U01 (PIs: Tyner, Druker, Smith, Piehowski), 2022–2027. Co-Investigator.
+</li>
+<li data-index="3">
+<strong>Patient-specific blood cell reactivity and flow dynamic profiles in transcatheter aortic valve replacement.</strong> NIH R01 (PI: Monica Hinds), 2023–2027. Co-Investigator.
+</li>
+<li data-index="4">
+<strong>OHSU Knight Cancer Institute Cancer Center Support Grant.</strong> NCI P30 CA069533 (PI: Brian Druker), 2022–2027. Faculty Biostatistician.
+</li>
 </ul>
+<div class="listing-no-matching d-none">No matching items</div>
+</div>
 </section>
+
 
 
 
