@@ -123,7 +123,21 @@
     "href": "research.html",
     "title": "Research",
     "section": "",
-    "text": "My research interests focus on the analysis of high dimensional data including omics data and electronic health record data, and risk prediction models to improve disease screening and prevention. I have made substantial contributions to:\n\nStatistical methodology in risk prediction and high dimensional data analysis using machine learning approaches, including regularized regression and kernel machine methods\nAnalysis of ‘omics’ data through genetic risk prediction and association of transcriptomic, proteomic, lipidomic, or metabolomic features with disease and treatment outcomes\nGenetic risk prediction of cancer, including breast cancer risk validation in the Million Veteran Program\nCardiovascular disease risk factors, including lipid metabolism and atherosclerosis\nData science approaches including interactive applications (R Shiny) and open-source software for dissemination of research\n\nBeyond traditional statistical collaboration, I have contributed to integrative efforts in data science in the context of public health and medical research by developing machine learning modeling approaches and through non-traditional dissemination of research via interactive applications and open-source software."
+    "text": "My research interests focus on the analysis of high dimensional data including omics data and electronic health record data, and risk prediction models to improve disease screening and prevention.\nMuch of my current work is in cancer. I co-direct Biostatistics & Clinical Trials in the Knight Cancer Institute’s Cancer Data Science Shared Resource, and I am validating an AI breast-cancer risk model in a diverse population of women Veterans (JSM 2026 slides)."
+  },
+  {
+    "objectID": "research.html#contributions",
+    "href": "research.html#contributions",
+    "title": "Research",
+    "section": "Contributions",
+    "text": "Contributions\n\nStatistical methodology in risk prediction and high dimensional data analysis using machine learning approaches, including regularized regression and kernel machine methods.\nJASA 2011, JASA 2015, Biometrics 2019, JMLR 2020\nAnalysis of ‘omics’ data through genetic risk prediction and association of transcriptomic, proteomic, lipidomic, or metabolomic features with disease and treatment outcomes.\nBioinformatics 2017, Mol Cell Proteomics 2017, Sci Transl Med 2025\nGenetic risk prediction of cancer, including breast cancer risk validation in the Million Veteran Program.\nJCO Precision Oncology 2021, Health Equity 2023, Am J Hum Genet 2020\nCardiovascular disease risk factors, including lipid metabolism and atherosclerosis.\nCirculation Research 2016, JACC 2022, JAHA 2026\nData science approaches including interactive applications (R Shiny) and open-source software for dissemination of research.\nSTART App, data equity app, PeerJ 2017, software\n\nI share methods as software and interactive apps so that collaborators and other researchers can use them directly. All publications"
+  },
+  {
+    "objectID": "research.html#selected-current-funding",
+    "href": "research.html#selected-current-funding",
+    "title": "Research",
+    "section": "Selected current funding",
+    "text": "Selected current funding\nI am a co-investigator or biostatistician on these projects. The full CV lists all grants.\n\niPRISM: Imaging-enhanced Prediction of Risk for Sudden cardiac death in HCM. NIH R01 (PI: Seshadri Balaji), 2025–2029. Biostatistician.\nPolygenic risk scores to predict post-traumatic epilepsy in the Million Veteran Program. Department of Defense CDMRP (PI: Marissa Kellogg), 2025–2028. Co-Investigator.\nProteogenomic characterization of early and late resistance mechanisms in acute myeloid leukemia. NIH U01 (PIs: Tyner, Druker, Smith, Piehowski), 2022–2027. Co-Investigator.\nPatient-specific blood cell reactivity and flow dynamic profiles in transcatheter aortic valve replacement. NIH R01 (PI: Monica Hinds), 2023–2027. Co-Investigator.\nOHSU Knight Cancer Institute Cancer Center Support Grant. NCI P30 CA069533 (PI: Brian Druker), 2022–2027. Faculty Biostatistician."
   },
   {
     "objectID": "talks.html",
