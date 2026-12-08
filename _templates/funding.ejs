@@ -1,0 +1,5 @@
+<ul>
+<% for (const item of items) { %>
+<li <%= metadataAttrs(item) %>><strong><%= item.title %>.</strong> <%= item.funder %>, <%= item.years %>. <%= item.role %>.</li>
+<% } %>
+</ul>

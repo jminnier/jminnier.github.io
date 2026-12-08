@@ -1,0 +1,10 @@
+{
+  "_about": "Grants shown under 'Selected current funding' on research.qmd, in this order. 'match' is a piece of the grant title in the CV's active grants (generated/grants_active.json). Years and role come from the CV; title, funder and pi here are the website wording. A grant that is no longer active in the CV drops off with a warning. Never add amounts, effort or pending grants.",
+  "grants": [
+    {"match": "iPRISM", "title": "iPRISM: Imaging-enhanced Prediction of Risk for Sudden cardiac death in HCM", "funder": "NIH R01", "pi": "Seshadri Balaji"},
+    {"match": "Post-Traumatic Epilepsy", "title": "Polygenic risk scores to predict post-traumatic epilepsy in the Million Veteran Program", "funder": "Department of Defense CDMRP", "pi": "Marissa Kellogg"},
+    {"match": "Proteogenomic characterization", "title": "Proteogenomic characterization of early and late resistance mechanisms in acute myeloid leukemia", "funder": "NIH U01", "pi": "Tyner, Druker, Smith, Piehowski", "pi_label": "PIs"},
+    {"match": "transcatheter aortic valve", "title": "Patient-specific blood cell reactivity and flow dynamic profiles in transcatheter aortic valve replacement", "funder": "NIH R01", "pi": "Monica Hinds"},
+    {"match": "OHSU Knight Cancer Institute", "title": "OHSU Knight Cancer Institute Cancer Center Support Grant", "funder": "NCI P30 CA069533", "pi": "Brian Druker"}
+  ]
+}

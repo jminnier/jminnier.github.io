@@ -46,7 +46,7 @@ I build and validate risk prediction models and develop methods for high-dimensi
 ::: {.wrap}
 ## Research
 
-[74 peer-reviewed papers, 4,700+ citations. [All publications](publications.qmd)]{.lead-line}
+[{{< var pubs.n >}} peer-reviewed papers, {{< var scholar.citations >}} citations. [All publications](publications.qmd)]{.lead-line}
 
 ::: {.cols}
 ::: {}

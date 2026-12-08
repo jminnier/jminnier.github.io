@@ -23,7 +23,7 @@ aliases:
 ::: {.wrap .pagehead}
 # Publications
 
-74 peer-reviewed papers, 26 as first, second or last author. **Minnier J** is in bold; *italics* mark students I mentored on the paper; \* marks equal contribution.
+{{< var pubs.n >}} peer-reviewed papers, {{< var pubs.lead >}} as first, second or last author. **Minnier J** is in bold; *italics* mark students I mentored on the paper; \* marks equal contribution.
 
 ::: {.btns}
 [<i class="bi bi-mortarboard"></i> Google Scholar](https://scholar.google.com/citations?hl=en&user=ZAw3q_MAAAAJ)

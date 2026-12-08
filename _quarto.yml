@@ -7,7 +7,10 @@ project:
     - google82a11f6569e872dd.html
   pre-render:
     - scripts/update_talks.py
+    - scripts/update_teaching.py
     - scripts/update_publications.py
+    - scripts/update_funding.py
+    - scripts/update_site_facts.py
   render:
     - "*.qmd"
 

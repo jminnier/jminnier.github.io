@@ -9,7 +9,7 @@ aliases:
 # Curriculum vitae
 
 ::: {.btns}
-[<i class="bi bi-download"></i> Download CV (PDF, December 2026)](files/CV_Jessica_Minnier_2026_full.pdf){.primary}
+[<i class="bi bi-download"></i> Download CV (PDF, {{< var cv.date >}})](files/CV_Jessica_Minnier_2026_full.pdf){.primary}
 :::
 :::
 
