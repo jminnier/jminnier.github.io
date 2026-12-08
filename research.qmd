@@ -1,0 +1,16 @@
+---
+title: "Research"
+aliases:
+  - /research/
+  - /research_support/
+---
+
+My research interests focus on the analysis of high dimensional data including omics data and electronic health record data, and risk prediction models to improve disease screening and prevention. I have made substantial contributions to:
+
+- **Statistical methodology** in risk prediction and high dimensional data analysis using machine learning approaches, including regularized regression and kernel machine methods
+- **Analysis of 'omics' data** through genetic risk prediction and association of transcriptomic, proteomic, lipidomic, or metabolomic features with disease and treatment outcomes
+- **Genetic risk prediction of cancer**, including breast cancer risk validation in the Million Veteran Program
+- **Cardiovascular disease risk factors**, including lipid metabolism and atherosclerosis
+- **Data science approaches** including interactive applications (R Shiny) and open-source software for dissemination of research
+
+Beyond traditional statistical collaboration, I have contributed to integrative efforts in data science in the context of public health and medical research by developing machine learning modeling approaches and through non-traditional dissemination of research via interactive applications and open-source software.

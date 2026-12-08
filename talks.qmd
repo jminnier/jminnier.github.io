@@ -1,0 +1,23 @@
+---
+pagetitle: "Talks | Jessica Minnier, Ph.D."
+description: "Talks, guest lectures and conference presentations, with slides."
+listing:
+  - id: talks
+    contents: data/talks.yml
+    template: _templates/rows.ejs
+    sort: "date desc"
+page-layout: full
+aliases:
+  - /talks/
+---
+
+::: {.wrap .pagehead}
+# Talks
+
+Slides from conference talks, invited seminars and guest lectures. Source code for each is in [jminnier/talks_etc](https://github.com/jminnier/talks_etc).
+:::
+
+::: {.wrap .section}
+::: {#talks}
+:::
+:::

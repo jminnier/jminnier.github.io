@@ -1,0 +1,4 @@
+- {title: "RBootcamp", subtitle: "Interactive R lessons for beginners, with Ted Laderas", when: "Lessons", path: "https://r-bootcamp.netlify.com/"}
+- {title: "Data exploration learnr workbooks", subtitle: "Interactive workbooks for the OHSU Data Science Institute, with Ted Laderas", when: "Workbooks", path: "https://github.com/laderast/DSIExplore"}
+- {title: "Reproducible research resources", subtitle: "Knight Biostatistics Shared Resource", when: "Guide", path: "http://ohsu-knight-cancer-biostatistics.github.io/reproducible-research/"}
+- {title: "NHANES data explorer", subtitle: "Shiny and learnr tools for exploratory analysis, with Ted Laderas", when: "App", path: "https://laderast.github.io/nhanes_explore"}

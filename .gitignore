@@ -1,3 +1,16 @@
-_site
-.sass-cache
-.jekyll-metadata
+_site/
+.quarto/
+.Rproj.user/
+.Rhistory
+.DS_Store
+/.impeccable/mocks/
+
+/.quarto/
+**/*.quarto_ipynb
+# private CV variants are kept outside this repo in ~/github/cv-private
+/.impeccable/review/
+# old draft pages (include grant funding details); kept locally only
+/_archive/
+# internal design notes (kept locally, not published)
+/PRODUCT.md
+/.impeccable/

@@ -1,0 +1,106 @@
+---
+pagetitle: "Jessica Minnier, Ph.D. | Biostatistics, OHSU"
+description: "Biostatistician at OHSU working on risk prediction, high-dimensional omics and EHR data, and open teaching in statistics and R."
+image: images/myself.jpg
+listing:
+  - id: featured-teaching
+    contents: [data/courses.yml, data/workshops.yml]
+    template: _templates/cards.ejs
+    include:
+      featured: true
+    sort: "order"
+  - id: recent-talks
+    contents: data/talks.yml
+    template: _templates/rows.ejs
+    sort: "date desc"
+    max-items: 3
+page-layout: full
+aliases:
+  - /about/
+  - /blog/
+  - /links/
+---
+
+::: {.wrap .about}
+![](images/myself.jpg){.portrait fig-alt="Jessica Minnier"}
+
+::: {}
+# Jessica Minnier, Ph.D.
+
+[Associate Professor of Biostatistics, OHSU-PSU School of Public Health<br>Co-Director, Biostatistics &amp; Clinical Trials, Cancer Data Science Shared Resource, Knight Cancer Institute]{.role}
+
+I build and validate risk prediction models and develop methods for high-dimensional data, from omics assays to electronic health records. I collaborate across cancer, cardiovascular disease, neuroscience and Veterans' health, and I teach statistical inference and R with open course materials.
+
+::: {.btns}
+[<i class="bi bi-envelope"></i> Email](mailto:minnier@ohsu.edu){.primary}
+[<i class="bi bi-mortarboard"></i> Scholar](https://scholar.google.com/citations?user=ZAw3q_MAAAAJ)
+[<i class="bi bi-github"></i> GitHub](https://github.com/jminnier)
+[<i class="bi bi-person-badge"></i> ORCID](https://orcid.org/0000-0002-3527-2757)
+[<i class="bi bi-linkedin"></i> LinkedIn](https://www.linkedin.com/in/jessica-minnier/)
+[<i class="bi bi-file-earmark-text"></i> CV](files/CV_Jessica_Minnier_2026_full.pdf)
+:::
+:::
+:::
+
+::: {.band}
+::: {.wrap}
+## Research
+
+[74 peer-reviewed papers, 4,700+ citations. [All publications](publications.qmd)]{.lead-line}
+
+::: {.cols}
+::: {}
+### Risk prediction and AI validation
+
+Methods for building and checking clinical risk models, from kernel machines and EHR feature selection to validating an AI breast-cancer risk model in Veterans.
+
+[Biometrics 2019](https://doi.org/10.1111/biom.12987), [JASA 2015](https://doi.org/10.1080/01621459.2014.908778)
+:::
+
+::: {}
+### Omics and high-dimensional data
+
+Transcriptomic, proteomic and metabolomic analysis, and tools that let scientists explore their own RNA-seq results.
+
+[START App](https://kcvi.shinyapps.io/START/), [Bioinformatics 2017](https://doi.org/10.1093/bioinformatics/btw624)
+:::
+
+::: {}
+### Cardiovascular and cancer science
+
+Long-running collaborations on lipids and heart disease, leukemia trials and cancer risk, including the Million Veteran Program.
+
+[JAHA 2026](https://doi.org/10.1161/JAHA.125.048864), [Sci Transl Med 2025](https://doi.org/10.1126/scitranslmed.adq3110)
+:::
+:::
+:::
+:::
+
+::: {.wrap .section}
+## Teaching
+
+[Open course sites with slides, notes and code. [All courses and workshops](teaching.qmd)]{.lead-line}
+
+::: {#featured-teaching}
+:::
+:::
+
+::: {.wrap .section}
+## Recent talks
+
+[[All talks since 2016](talks.qmd)]{.lead-line}
+
+::: {#recent-talks}
+:::
+:::
+
+::: {.wrap .section}
+## Work with me
+
+[OHSU investigators can request biostatistics support for grants, trials and analyses through the [Cancer Data Science Shared Resource](https://www.ohsu.edu/knight-cancer-institute/cancer-data-science-shared-resource) intake form. For methods collaborations, email me a short description of the question and the data. [More about collaborating](collaborate.qmd)]{.lead-line}
+
+::: {.btns}
+[Request CDSSR support](https://www.ohsu.edu/knight-cancer-institute/cancer-data-science-shared-resource){.primary}
+[Email about a collaboration](mailto:minnier@ohsu.edu)
+:::
+:::

@@ -1,0 +1,5 @@
+<ul class="rows">
+<% for (const item of items) { %>
+<li <%= metadataAttrs(item) %>><span class="when"><%= item.when %></span><div><b><a href="<%- item.path %>"><%= item.title %></a></b><small><%= item.venue || item.subtitle %><% for (const l of (item.links || [])) { %><a href="<%- l.url %>"><%= l.label %></a><% } %></small></div></li>
+<% } %>
+</ul>

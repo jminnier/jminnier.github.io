@@ -1,0 +1,5 @@
+{
+  "_about": "Website-only adjustments applied on top of the CV text. The December 2026 citation corrections were made in the CV itself, so only display fixes remain. Each 'fix' is [find, replace]; 'doi' or 'url' sets the link.",
+  "37": {"url": "https://jmlr.org/papers/v21/19-117.html"},
+  "22": {"fix": [["*Gao L***,**", "*Gao L*,"]]}
+}

@@ -1,0 +1,5 @@
+<ol class="pubs">
+<% for (const item of items) { %>
+<li <%= metadataAttrs(item) %> value="<%= item.n %>"><span class="cite"><%- item.citation %></span><% if (item.doi) { %> <a class="doi" href="https://doi.org/<%- item.doi %>">doi:<%= item.doi %></a><% } else if (item.url) { %> <a class="doi" href="<%- item.url %>">Journal page</a><% } %></li>
+<% } %>
+</ol>

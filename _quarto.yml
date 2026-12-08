@@ -1,0 +1,48 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - CNAME
+    - files/
+    - google82a11f6569e872dd.html
+  pre-render:
+    - scripts/update_talks.py
+    - scripts/update_publications.py
+  render:
+    - "*.qmd"
+
+website:
+  title: "Jessica Minnier, Ph.D."
+  site-url: https://jessicaminnier.com
+  description: "Biostatistician at OHSU: risk prediction, high-dimensional data and open teaching."
+  open-graph: true
+  navbar:
+    background: "#ffffff"
+    foreground: "#1f2a37"
+    right:
+      - text: Research
+        href: research.qmd
+      - text: Publications
+        href: publications.qmd
+      - text: Software
+        href: shiny.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Talks
+        href: talks.qmd
+      - text: Collaborate
+        href: collaborate.qmd
+      - text: CV
+        href: cv.qmd
+  page-footer:
+    left: "Jessica Minnier, Ph.D., Oregon Health & Science University"
+    right: "Built with [Quarto](https://quarto.org). [Source on GitHub](https://github.com/jminnier/jminnier.github.io)"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - custom.scss
+    toc: false
+    page-layout: article
+    smooth-scroll: true

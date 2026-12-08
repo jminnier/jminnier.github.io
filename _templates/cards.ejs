@@ -1,0 +1,20 @@
+<% const pics = items.filter(i => i.image), rest = items.filter(i => !i.image); %>
+<div class="cards">
+<% for (const item of pics) { %>
+<article class="card-x" <%= metadataAttrs(item) %>>
+<a href="<%- item.path %>" tabindex="-1" aria-hidden="true"><img src="<%- item.image %>" alt="" loading="lazy"></a>
+<div class="body">
+<h3><a href="<%- item.path %>"><%= item.title %></a></h3>
+<% if (item.subtitle) { %><p class="meta"><%= item.subtitle %></p><% } %>
+<% if (item.when) { %><span class="pill"><%= item.when %></span><% } %>
+</div>
+</article>
+<% } %>
+</div>
+<% if (rest.length) { %>
+<ul class="rows rows-after">
+<% for (const item of rest) { %>
+<li <%= metadataAttrs(item) %>><span class="when"><%= item.when %></span><div><b><a href="<%- item.path %>"><%= item.title %></a></b><small><%= item.subtitle %></small></div></li>
+<% } %>
+</ul>
+<% } %>

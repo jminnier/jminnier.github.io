@@ -1,0 +1,17 @@
+---
+pagetitle: "Collaborate | Jessica Minnier, Ph.D."
+page-layout: full
+---
+
+::: {.wrap .pagehead}
+# Work with me
+
+I co-direct Biostatistics &amp; Clinical Trials in the Knight Cancer Institute's Cancer Data Science Shared Resource (CDSSR). OHSU investigators can request biostatistics support for grant applications, clinical trials and analyses through the [CDSSR intake form](https://www.ohsu.edu/knight-cancer-institute/cancer-data-science-shared-resource).
+
+For methods collaborations in risk prediction or high-dimensional data, email me a short description of the scientific question, the data, and your timeline.
+
+::: {.btns}
+[Request CDSSR support](https://www.ohsu.edu/knight-cancer-institute/cancer-data-science-shared-resource){.primary}
+[Email about a collaboration](mailto:minnier@ohsu.edu)
+:::
+:::

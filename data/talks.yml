@@ -1,0 +1,137 @@
+# Generated from the jminnier/talks_etc README by scripts/update_talks.py.
+# Do not edit by hand: add talks to that README instead.
+- title: "Beyond \"Adjusting for Race\": Data Equity in Clinical Research"
+  venue: "OHSU HIP 523 Data Science for Clinical & Translational Research, Guest Lecture"
+  date: 2026-11-11
+  when: "Nov 2026"
+  path: https://jminnier-talks.netlify.app/2026_11_HIP523_DataEquity/2026_11_HIP523_dataequity.html
+  links:
+    - {label: "PDF", url: "https://jminnier-talks.netlify.app/2026_11_HIP523_DataEquity/2026_11_HIP523_dataequity.pdf"}
+    - {label: "App", url: "https://minnier.shinyapps.io/equity_regression/"}
+- title: "JSM 2026 Recap"
+  venue: "OHSU Knight CDSSR"
+  date: 2026-08-12
+  when: "Aug 2026"
+  path: https://jminnier-talks.netlify.app/2026_08_cdssr_jsm_recap/jsm_2026_recap.html
+- title: "Validating AI Breast-Cancer Risk Prediction in a Diverse Veteran Population"
+  venue: "Joint Statistical Meetings"
+  date: 2026-08-05
+  when: "Aug 2026"
+  path: https://jminnier-talks.netlify.app/2026_08_JSM_AI_BC/JSM_VA_2026_08.html
+- title: "Validating AI Breast-Cancer Risk Prediction in a Diverse Veteran Population"
+  venue: "WNAR 2026"
+  date: 2026-06-16
+  when: "Jun 2026"
+  path: https://jminnier-talks.netlify.app/2026_06_WNAR_AI_BC/WNAR_VA_2026.html
+- title: "Risk Prediction for Police Stolen Vehicle Operations Data"
+  venue: "WNAR 2026"
+  date: 2026-06-16
+  when: "Jun 2026"
+  path: https://jminnier-talks.netlify.app/2026_06_WNAR_PortlandPoliceBureau/wnar_ppb2026.html
+- title: "Catching Stolen Cars with Math"
+  venue: "Barlow High School, AP Statistics Class"
+  date: 2026-05-14
+  when: "May 2026"
+  path: https://jminnier-talks.netlify.app/2026_svo_hs.html
+- title: "Modern Approaches to Prediction Modeling: Integrating AI and Machine Learning"
+  venue: "OHSU AI Research Summit"
+  date: 2025-11-21
+  when: "Nov 2025"
+  path: https://jminnier-talks.netlify.app/2025_11_AI_Summit_OHSU/minnier_ai_summit_prediction.pdf
+- title: "Beyond \"Adjusting for Race\": Data Equity in Clinical Research"
+  venue: "OHSU HIP 523 Computerized Data Management, Guest Lecture"
+  date: 2025-10-21
+  when: "Oct 2025"
+  path: https://jminnier-talks.netlify.app/2025_10_HIP523_DataEquity/2025_10_HIP523_dataequity.html
+- title: "Beyond \"Adjusting for Race\": Data Equity in Clinical Research"
+  venue: "OHSU APOM Grand Rounds"
+  date: 2025-10-06
+  when: "Oct 2025"
+  path: https://jminnier-talks.netlify.app/2025_10_DataEquityAPOM_GR/2025_10_APOM_GR_dataequity.html
+- title: "Data Equity"
+  venue: "OHSU HIP 523 Computerized Data Management, Guest Lecture"
+  date: 2024-10-23
+  when: "Oct 2024"
+  path: https://jminnier-talks.netlify.app/2024_10_HIP523_DataEquity/2024_10_HIP523_dataequity.html
+  links:
+    - {label: "controls in equity analyses", url: "https://jminnier-talks.netlify.app/2024_10_HIP523_DataEquity/equity-analysis-slides.html"}
+- title: "Rigor and Reproducibility in Data Science"
+  venue: "OHSU Summer Students"
+  date: 2024-07-30
+  when: "Jul 2024"
+  path: https://jminnier-talks.netlify.app/2024_07_Reproducibility_Trainees/2024_07_reproducibility_trainees.html
+- title: "Power and Sample Size for RNA-seq Experiments"
+  venue: "OCTRI BERD Research Forum"
+  date: 2023-11-01
+  when: "Nov 2023"
+  path: https://jminnier-talks.netlify.app/2023_11_PowerSampleSize_OCTRIBERD_RNAseq/2023_11_pss_rnaseq.html
+- title: "Rigor & Reproducibility: sample size and power calculations"
+  venue: "OHSU School of Medicine Rigor & Reproducibility"
+  date: 2023-05-02
+  when: "May 2023"
+  path: https://jminnier-talks.netlify.app/2019_03_SampleSizeAACR/2023_05_SOM_Reproducibility_Minnier.html
+- title: "Is n=3 enough? How to approach sample size and power calculations"
+  venue: "OHSU School of Medicine Rigor & Reproducibility"
+  date: 2021-10-19
+  when: "Oct 2021"
+  path: https://jminnier-talks.netlify.app/2019_03_SampleSizeAACR/2021_10_SOM_Reproducibility_Minnier.html
+- title: "Paving the Way: Women as Mentors and Advocates for Junior Statisticians"
+  venue: "WNAR 2021"
+  date: 2021-06-14
+  when: "Jun 2021"
+  path: https://jminnier-talks.netlify.app/2021_06_14_WNAR2021_Nightingale/2021_06_florence_nightingale_wnar.html
+- title: "Reproducibility in Data Science"
+  venue: "OHSU HIP 523 Computerized Data Management, Guest Lecture"
+  date: 2020-05-19
+  when: "May 2020"
+  path: https://jminnier-talks.netlify.app/2020_05_Reproducibility_HIP/2020_05_reproducibility_hip.html
+- title: "Evaluation of Diagnostic Tests"
+  venue: "OHSU Knight Cancer Institute, Cancer Clinical Trial Methods Training Workshop"
+  date: 2020-01-17
+  when: "Jan 2020"
+  path: https://jminnier-talks.netlify.app/2020_01_Knight_DiagnosticTests/2020_01_Knight_Diagnostic.html
+- title: "Sharpening the Tools in Your Data Science Toolbox"
+  venue: "Joint Statistical Meetings"
+  date: 2019-07-29
+  when: "Jul 2019"
+  path: https://jminnier-talks.netlify.app/2019_07_JSM_DataScienceSkills/2019_07_JSM_DataScience.html
+- title: "Is n=3 enough? How to approach sample size and power calculations"
+  venue: "OHSU School of Medicine Rigor & Reproducibility"
+  date: 2019-05-03
+  when: "May 2019"
+  path: https://jminnier-talks.netlify.app/2019_03_SampleSizeAACR/2019_05_SOM_Reproducibility_Minnier.html
+- title: "Is n=3 enough? How to approach sample size and power calculations"
+  venue: "AACR Methods Workshop: Sample Size and Power Workshop for Basic, Translational, and Clinical Studies"
+  date: 2019-03-30
+  when: "Mar 2019"
+  path: https://jminnier-talks.netlify.app/2019_03_SampleSizeAACR/2019_03_AACR_Minnier.html
+- title: "Shiny Apps in Genomics and Clinical Trials"
+  venue: "R in Pharma"
+  date: 2018-08-14
+  when: "Aug 2018"
+  path: https://jminnier-talks.netlify.app/2018_08_rpharma_shiny/minnier_rpharma2018.html
+- title: "Mixing Active Learning and Lecturing: Using Interactive Visualization as a Teaching Tool"
+  venue: "Joint Statistical Meetings"
+  date: 2018-07-29
+  when: "Jul 2018"
+  path: https://jminnier-talks.netlify.app/2018_07_jsm_interactivelearning/minnier_jsm2018
+- title: "Statistics!"
+  venue: "OHSU BioData Club"
+  date: 2018-03-02
+  when: "Mar 2018"
+  path: https://jminnier-talks.netlify.app/2018_03_Biodata_StatsPapers/minnier_biodata
+- title: "Rstudio::conf recap, Jenny Bryan's workshop"
+  venue: "Portland R Meetup"
+  date: 2018-02-26
+  when: "Feb 2018"
+  path: https://jminnier-talks.netlify.app/2018_02_PDXR_RstudioRecap/subset_of_rstudioconf_jennybryan_slides.pdf
+- title: "Building Shiny Apps: With Great Power Comes Great Responsibility"
+  venue: "Conference on Statistical Practice"
+  date: 2018-02-16
+  when: "Feb 2018"
+  path: https://jminnier-talks.netlify.app/2018_02_shiny_csp/minnier_csp2018
+- title: "Building Shiny Apps: Challenges and Responsibilities"
+  venue: "Data Day Austin"
+  date: 2018-01-25
+  when: "Jan 2018"
+  path: https://jminnier-talks.netlify.app/2018_01_DataDayAustin_Shiny/minnier_shiny_slides.html

@@ -1,0 +1,9 @@
+<% let year = null; %>
+<% for (const item of items) { %>
+<% if (item.year !== year) { if (year !== null) { %></ol><% } year = item.year; %>
+<h3 class="pub-year" id="y<%= year %>"><%= year %></h3>
+<ol class="pubs">
+<% } %>
+<li <%= metadataAttrs(item) %> value="<%= item.n %>"><span class="cite"><%- item.citation %></span><% if (item.doi) { %> <a class="doi" href="https://doi.org/<%- item.doi %>">doi:<%= item.doi %></a><% } else if (item.url) { %> <a class="doi" href="<%- item.url %>">Journal page</a><% } %></li>
+<% } %>
+<% if (year !== null) { %></ol><% } %>

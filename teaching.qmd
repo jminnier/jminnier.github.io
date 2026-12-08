@@ -1,0 +1,63 @@
+---
+pagetitle: "Teaching | Jessica Minnier, Ph.D."
+description: "Courses, workshops and open teaching materials in statistics, R and Quarto."
+listing:
+  - id: courses
+    contents: data/courses.yml
+    template: _templates/courses.ejs
+    sort: "date desc"
+  - id: workshops
+    contents: data/workshops.yml
+    template: _templates/cards.ejs
+    sort: "date desc"
+  - id: materials
+    contents: data/materials.yml
+    template: _templates/rows.ejs
+page-layout: full
+aliases:
+  - /bsta552/
+  - /intro_biostats/
+  - /rnaseq_nano/
+  - /teaching_other/
+---
+
+::: {.wrap .pagehead}
+# Teaching
+
+I teach in the MS Biostatistics program at the OHSU-PSU School of Public Health and run R and Quarto workshops for researchers across OHSU. Each course has its own website; choose the term you are enrolled in.
+
+::: {.btns}
+[Courses](#courses-section)
+[Workshops](#workshops-section)
+[Online materials](#materials-section)
+:::
+:::
+
+::: {.wrap .section #courses-section}
+## Courses
+
+::: {#courses}
+:::
+:::
+
+::: {.wrap .section #workshops-section}
+## Workshops
+
+[Short courses for OHSU researchers, trainees and conferences.]{.lead-line}
+
+::: {#workshops}
+:::
+:::
+
+::: {.wrap .section #materials-section}
+## Online materials
+
+::: {#materials}
+:::
+
+### Other teaching
+
+- **OHSU School of Medicine:** co-instructor for *A Hands-On Introduction to RNA-seq* (nano course, 2017) and lecturer in *Introduction to Statistics* for the MD Scholarly Projects course (2017).
+- **Mentoring:** BSTA 500 research and reading courses, MS comprehensive exam preparation, and MPH and MS student advising.
+- **Harvard School of Public Health, 2008–2012:** co-instructor for Problem Solving in Advanced Statistics, and teaching assistant for courses in clinical trials, longitudinal data analysis, statistical genetics and statistical inference. Distinguished Teaching Award.
+:::

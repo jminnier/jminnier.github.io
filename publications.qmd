@@ -1,0 +1,57 @@
+---
+pagetitle: "Publications | Jessica Minnier, Ph.D."
+description: "Peer-reviewed publications in biostatistics, risk prediction, omics and clinical research."
+page-layout: full
+listing:
+  - id: methods
+    contents: data/publications.yml
+    template: _templates/pubs-plain.ejs
+    include:
+      methods: true
+    sort: "n desc"
+  - id: all-pubs
+    contents: data/publications.yml
+    template: _templates/pubs.ejs
+    sort:
+      - "year desc"
+      - "n desc"
+aliases:
+  - /publications/
+  - /publications_old/
+---
+
+::: {.wrap .pagehead}
+# Publications
+
+74 peer-reviewed papers, 26 as first, second or last author. **Minnier J** is in bold; *italics* mark students I mentored on the paper; \* marks equal contribution.
+
+::: {.btns}
+[<i class="bi bi-mortarboard"></i> Google Scholar](https://scholar.google.com/citations?hl=en&user=ZAw3q_MAAAAJ)
+[<i class="bi bi-person-badge"></i> ORCID](https://orcid.org/0000-0002-3527-2757)
+[<i class="bi bi-file-earmark-text"></i> CV (PDF)](files/CV_Jessica_Minnier_2026_full.pdf)
+:::
+:::
+
+::: {.wrap .section}
+## Statistical methods and software
+
+[Papers where the main contribution is a new statistical method or software tool. Numbers match the full list below.]{.lead-line}
+
+::: {#methods}
+:::
+:::
+
+::: {.wrap .section}
+## All peer-reviewed papers
+
+::: {#all-pubs}
+:::
+
+### Book chapter
+
+**Minnier J**, Pennock ND, Guo Q, Schedin P, Harrington CA. (2018) RNA-Seq and expression arrays: selection guidelines for genome-wide expression profiling. In: Raghavachari N, Garcia-Reyero N (eds) *Gene Expression Analysis*. Methods in Molecular Biology, vol 1783. Humana Press, pp. 7-33. [doi:10.1007/978-1-4939-7834-2_2](https://doi.org/10.1007/978-1-4939-7834-2_2)
+
+### Dissertation
+
+**Minnier J** (2012). *Inference and Prediction for High Dimensional Data via Penalized Regression and Kernel Machine Methods.* Ph.D. dissertation, Harvard University.
+:::

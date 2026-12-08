@@ -1,0 +1,128 @@
+/*-- scss:defaults --*/
+// Polished Academic A: calm, roomy, one blue accent.
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap");
+
+$ink: #1f2a37;
+$mute: #5b6675;
+$line: #e3e8ee;
+$soft: #f4f7fa;
+$accent: #2f5f86;
+$accent-ink: #234a6a;
+
+$font-family-sans-serif: "Rubik", system-ui, -apple-system, "Segoe UI", sans-serif;
+$font-size-root: 17px;
+$body-color: $ink;
+$headings-color: $ink;
+$headings-font-weight: 600;
+$link-color: $accent;
+$link-decoration: none;
+$primary: $accent;
+$border-color: $line;
+$navbar-bg: #ffffff;
+$footer-bg: #ffffff;
+$footer-fg: $mute;
+
+/*-- scss:rules --*/
+::selection { background: #dbe7f1; }
+body { line-height: 1.65; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid $accent; outline-offset: 3px; border-radius: 3px; }
+
+// Navbar
+.navbar { border-bottom: 1px solid $line; }
+.navbar-title { font-weight: 700; }
+.navbar .nav-link { color: $mute !important; }
+.navbar .nav-link:hover { color: $ink !important; text-decoration: none; }
+.navbar .nav-link.active { color: $ink !important; box-shadow: inset 0 -2px 0 $accent; }
+
+// Page width
+.wrap { max-width: 1120px; margin-inline: auto; padding-inline: 8px; }
+
+// Home: profile
+.about { display: grid; grid-template-columns: 300px 1fr; gap: 64px; padding-block: 56px 56px; align-items: center; }
+.about img.portrait { width: 300px; aspect-ratio: 1; object-fit: cover; border-radius: 12px; display: block; }
+.about h1 { font-size: 2.6rem; line-height: 1.1; letter-spacing: -.02em; margin: 0 0 .4rem; }
+.about .role { color: $mute; margin-bottom: 1rem; line-height: 1.5; }
+.about p { max-width: 62ch; }
+
+// Buttons
+.btns { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 1.2rem; }
+.btns a, a.btn-line { display: inline-flex; align-items: center; gap: 8px; border: 1px solid #cdd6e0; border-radius: 8px; padding: 7px 14px; font-size: 15px; font-weight: 500; color: $ink; background: #fff; text-decoration: none; transition: border-color .2s, background .2s; }
+.btns a:hover, a.btn-line:hover { border-color: $accent; background: $soft; text-decoration: none; }
+.btns a.primary, a.btn-line.primary { background: $accent; border-color: $accent; color: #fff; }
+.btns a.primary:hover, a.btn-line.primary:hover { background: $accent-ink; }
+
+// Bands and sections
+.band { background: $soft; border-block: 1px solid $line; padding-block: 52px 40px; }
+.section { padding-block: 52px 8px; }
+.section h2, .band h2 { font-size: 1.55rem; letter-spacing: -.01em; margin: 0 0 .3rem; border: 0; padding: 0; }
+.lead-line { color: $mute; margin-bottom: 1.5rem; }
+.cols { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; }
+.cols h3 { font-size: 1.05rem; margin: 0 0 .35rem; }
+.cols p { font-size: .95rem; color: #364152; margin-bottom: .5rem; }
+
+// Cards (custom listing template)
+.cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
+.card-x { background: #fff; border: 1px solid $line; border-radius: 12px; overflow: hidden; transition: box-shadow .25s, transform .25s; }
+.card-x:hover { box-shadow: 0 10px 28px rgba(31,42,55,.10); transform: translateY(-2px); }
+.card-x img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border-bottom: 1px solid $line; display: block; }
+.card-x .body { padding: 16px 18px 18px; }
+.card-x h3 { font-size: 1rem; line-height: 1.35; margin: 0 0 .25rem; }
+.card-x h3 a { color: $ink; }
+.card-x .meta { font-size: .87rem; color: $mute; margin: 0; }
+.pill { display: inline-block; font-size: 13px; font-weight: 600; color: $accent-ink; background: #e6eef6; border-radius: 999px; padding: 3px 11px; margin-top: 10px; }
+
+// Rows: talks and materials
+.rows { list-style: none; padding: 0; margin: 0; }
+.rows li { display: grid; grid-template-columns: 110px 1fr; gap: 20px; padding: 14px 0; border-top: 1px solid $line; }
+.rows .when { color: $mute; font-size: .9rem; font-variant-numeric: tabular-nums; }
+.rows b { font-weight: 600; }
+.rows small { display: block; color: $mute; font-size: .9rem; }
+.rows small a { margin-left: 10px; }
+
+// Teaching: course rows
+.course { display: grid; grid-template-columns: 280px 1fr; gap: 32px; padding: 28px 0; border-top: 1px solid $line; align-items: start; }
+.course img, .course .noimg { width: 100%; aspect-ratio: 16 / 10; border: 1px solid $line; border-radius: 10px; }
+.course img { object-fit: cover; object-position: top; display: block; }
+.course .noimg { background: $soft; display: grid; place-items: center; padding: 20px; color: $mute; font-weight: 600; font-size: 1.3rem; }
+.course h3 { font-size: 1.25rem; line-height: 1.3; margin: 0 0 .15rem; }
+.course .meta { color: $mute; font-size: .9rem; margin-bottom: .5rem; }
+.course p { max-width: 62ch; margin-bottom: 0; }
+.terms { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.terms a { border: 1px solid #cdd6e0; border-radius: 999px; padding: 3px 12px; font-size: 14.5px; font-weight: 500; }
+.terms a:hover { text-decoration: none; border-color: $accent; }
+.terms a.current { background: $accent; border-color: $accent; color: #fff; }
+
+.pagehead { padding-block: 48px 8px; }
+.pagehead h1 { font-size: 2.4rem; letter-spacing: -.02em; }
+.pagehead p { max-width: 66ch; color: #364152; }
+
+@media (max-width: 900px) {
+  .about { grid-template-columns: 1fr; gap: 24px; padding-block: 28px 36px; }
+  .about img.portrait { width: 180px; }
+  .about h1 { font-size: 2.1rem; }
+  .cols, .cards { grid-template-columns: 1fr; gap: 24px; }
+  .rows li { grid-template-columns: 1fr; gap: 2px; }
+  .course { grid-template-columns: 1fr; gap: 16px; }
+}
+
+// Quarto/Pandoc integration fixes
+body { overflow-x: clip; }
+h2, .h2 { border-bottom: 0 !important; padding-bottom: 0 !important; }
+section.level2 { padding-block: 52px 8px; }
+.band { margin-inline: calc(50% - 50vw); padding-inline: calc(50vw - 50%); }
+.band section.level2 { padding-block: 0; }
+.card-x h3, .course h3, .cols h3 { font-weight: 600; }
+.pagehead section.level1 { padding: 0; }
+.quarto-listing .card-x h3, .quarto-listing .course h3 { font-weight: 600; }
+@media (max-width: 500px) { .navbar-title { font-size: 1.05rem; } }
+.rows-after { margin-top: 40px; }
+#materials-section h3 { margin-top: 48px; font-size: 1.25rem; }
+
+// Publications
+.pub-year { font-size: 1.15rem; font-weight: 600; margin: 36px 0 8px; padding-top: 8px; }
+ol.pubs { padding-left: 2.6em; margin: 0; }
+ol.pubs li { padding: 8px 0 8px 6px; line-height: 1.55; font-size: .95rem; color: #364152; }
+ol.pubs li::marker { color: $mute; font-variant-numeric: tabular-nums; font-size: .85rem; }
+ol.pubs li b { color: $ink; }
+ol.pubs .doi { font-size: .85rem; white-space: nowrap; }

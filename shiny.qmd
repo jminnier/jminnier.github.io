@@ -1,0 +1,29 @@
+---
+title: "Shiny Apps"
+aliases:
+  - /shiny/
+  - /packages/
+---
+
+See my [github page](https://github.com/jminnier) for source code.
+
+## START - Shiny Transcriptome Analysis Tool
+
+START app allows users to upload their gene (or protein, miRNA, etc) expression data
+and interactively explore and visualize the data and analysis results. It provides simple analysis pipelines as well as
+the ability to visualize already analyzed data.
+
+[kcvi.shinyapps.io/START](https://kcvi.shinyapps.io/START)  
+[github jminnier/STARTapp](https://github.com/jminnier/STARTapp)  
+[Bioinformatics Publication](https://doi.org/10.1093/bioinformatics/btw624)
+
+Nelson J, Sklenar J, Barnes AP, *Minnier J* (2016).
+[The START App: A Web-Based RNAseq Analysis and Visualization Resource](https://doi.org/10.1093/bioinformatics/btw624).
+*Bioinformatics*, btw624.
+
+## Fellow Ranking
+
+A shiny app to implement a fellow ranking/matching algorithm developed for OHSU Knight Cardiovascular Institute.
+
+[kcvi.shinyapps.io/FellowRanking/](https://kcvi.shinyapps.io/FellowRanking/)  
+[github jminnier/fellow_ranking](https://github.com/jminnier/fellowranking_shiny)
