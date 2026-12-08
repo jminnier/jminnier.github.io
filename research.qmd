@@ -37,7 +37,7 @@ Much of my current work is in cancer. I co-direct Biostatistics & Clinical Trial
 
 **Data science approaches** including interactive applications (R Shiny) and open-source software for dissemination of research.
 
-[[START App](https://kcvi.shinyapps.io/START/), [data equity app](https://minnier.shinyapps.io/equity_regression/), [PeerJ 2017](https://doi.org/10.7717/peerj.3208), [software](shiny.qmd)]{.refs}
+[[START App](https://kcvi.shinyapps.io/START/), [data equity app](https://minnier.shinyapps.io/equity_regression/), [gRadual Shiny book](https://laderast.github.io/gradual_shiny/), [software](shiny.qmd)]{.refs}
 :::
 
 I share methods as software and interactive apps so that collaborators and other researchers can use them directly. [All publications](publications.qmd)

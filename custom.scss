@@ -132,3 +132,7 @@ ol.pubs .doi { font-size: .85rem; white-space: nowrap; }
 .themes > p { margin-bottom: .2rem; }
 .themes .refs { display: block; font-size: .92rem; margin-bottom: 1.4rem; color: $mute; }
 .section ul li { margin-bottom: .6rem; max-width: 80ch; }
+
+// Software page: titles match course titles
+#software .course h3 a { color: $ink; font-weight: 600; }
+#software .course h3 a:hover { color: $accent; }

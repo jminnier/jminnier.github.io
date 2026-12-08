@@ -1,0 +1,40 @@
+# Software and apps. Order sets position on the page.
+- title: "START: Shiny Transcriptome Analysis Resource Tool"
+  order: 1
+  image: images/software/start.webp
+  path: https://kcvi.shinyapps.io/START/
+  description: "Upload gene (or protein, miRNA, etc.) expression data and interactively explore and visualize the data and analysis results. Runs simple analysis pipelines or visualizes results you have already analyzed."
+  links:
+    - {label: "Open the app", url: "https://kcvi.shinyapps.io/START/", primary: true}
+    - {label: "Code", url: "https://github.com/jminnier/STARTapp"}
+    - {label: "Bioinformatics 2017", url: "https://doi.org/10.1093/bioinformatics/btw624"}
+- title: "Data equity regression app"
+  order: 2
+  image: images/software/equity.webp
+  path: https://minnier.shinyapps.io/equity_regression/
+  description: "Simulated examples of common pitfalls in health equity analyses: post-attribute bias, omitted variable bias, disparity versus mechanism, effect modification and prediction model fairness. Move the sliders to see how the models respond. Companion to my talks on data equity in clinical research."
+  links:
+    - {label: "Open the app", url: "https://minnier.shinyapps.io/equity_regression/", primary: true}
+    - {label: "Slides", url: "https://jminnier-talks.netlify.app/2026_11_HIP523_DataEquity/2026_11_HIP523_dataequity.html"}
+- title: "A gRadual Introduction to Shiny"
+  order: 3
+  image: images/software/gradual-shiny.webp
+  path: https://laderast.github.io/gradual_shiny/
+  description: "Online book and workshop that builds a Shiny app one step at a time. Written with Ted Laderas."
+  links:
+    - {label: "Read the book", url: "https://laderast.github.io/gradual_shiny/", primary: true}
+- title: "NHANES data explorer"
+  order: 4
+  image: images/software/nhanes.webp
+  path: https://laderast.github.io/nhanes_explore/
+  description: "Shiny and learnr tools for exploratory analysis of NHANES data, with Ted Laderas and Thomas Frohwein (2019)."
+  links:
+    - {label: "Slides and tools", url: "https://laderast.github.io/nhanes_explore/", primary: true}
+- title: "Fellow Ranking"
+  order: 5
+  image: images/software/fellow.webp
+  path: https://kcvi.shinyapps.io/FellowRanking/
+  description: "A Shiny app that implements a fellow ranking and matching algorithm developed for the OHSU Knight Cardiovascular Institute."
+  links:
+    - {label: "Open the app", url: "https://kcvi.shinyapps.io/FellowRanking/", primary: true}
+    - {label: "Code", url: "https://github.com/jminnier/fellowranking_shiny"}

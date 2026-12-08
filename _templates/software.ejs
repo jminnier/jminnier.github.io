@@ -1,0 +1,10 @@
+<% for (const item of items) { %>
+<article class="course" <%= metadataAttrs(item) %>>
+<a href="<%- item.path %>" tabindex="-1" aria-hidden="true"><img src="<%- item.image %>" alt="" loading="lazy"></a>
+<div>
+<h3><a href="<%- item.path %>"><%= item.title %></a></h3>
+<p><%= item.description %></p>
+<div class="terms"><% for (const l of (item.links || [])) { %><a href="<%- l.url %>"<% if (l.primary) { %> class="current"<% } %>><%= l.label %></a><% } %></div>
+</div>
+</article>
+<% } %>

@@ -1,29 +1,35 @@
 ---
-title: "Shiny Apps"
+pagetitle: "Software and apps | Jessica Minnier, Ph.D."
+description: "Interactive Shiny apps and open-source tools by Jessica Minnier, including the START RNA-seq app."
+page-layout: full
 aliases:
   - /shiny/
   - /packages/
+listing:
+  - id: software
+    contents: data/software.yml
+    template: _templates/software.ejs
+    sort: "order"
 ---
 
-See my [github page](https://github.com/jminnier) for source code.
+::: {.wrap .pagehead}
+# Software and apps
 
-## START - Shiny Transcriptome Analysis Tool
+I build interactive apps and share code so that collaborators, students and other researchers can use methods directly, without writing the analysis themselves. Most are written in R with Shiny.
+:::
 
-START app allows users to upload their gene (or protein, miRNA, etc) expression data
-and interactively explore and visualize the data and analysis results. It provides simple analysis pipelines as well as
-the ability to visualize already analyzed data.
+::: {.wrap .section}
+## Apps and tools
 
-[kcvi.shinyapps.io/START](https://kcvi.shinyapps.io/START)  
-[github jminnier/STARTapp](https://github.com/jminnier/STARTapp)  
-[Bioinformatics Publication](https://doi.org/10.1093/bioinformatics/btw624)
+::: {#software}
+:::
+:::
 
-Nelson J, Sklenar J, Barnes AP, *Minnier J* (2016).
-[The START App: A Web-Based RNAseq Analysis and Visualization Resource](https://doi.org/10.1093/bioinformatics/btw624).
-*Bioinformatics*, btw624.
+::: {.wrap .section}
+## Code
 
-## Fellow Ranking
-
-A shiny app to implement a fellow ranking/matching algorithm developed for OHSU Knight Cardiovascular Institute.
-
-[kcvi.shinyapps.io/FellowRanking/](https://kcvi.shinyapps.io/FellowRanking/)  
-[github jminnier/fellow_ranking](https://github.com/jminnier/fellowranking_shiny)
+- [Perturbation inference for regularized regression](https://github.com/jminnier/ptb-beta-paper): code for the perturbation method in [JASA 2015](https://doi.org/10.1080/01621459.2014.908778).
+- [Talks and teaching materials](https://github.com/jminnier/talks_etc): slides and materials from talks and workshops.
+- [awesome-rstats](https://github.com/jminnier/awesome-rstats): R packages and tricks I find useful.
+- All other code is on [GitHub](https://github.com/jminnier).
+:::
