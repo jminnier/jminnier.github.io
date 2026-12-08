@@ -25,28 +25,28 @@
     "href": "teaching.html#online-materials",
     "title": "Teaching",
     "section": "Online materials",
-    "text": "Online materials\n\n\n\nLessons\n\nRBootcampInteractive R lessons for beginners, with Ted Laderas\n\n\n\nWorkbooks\n\nData exploration learnr workbooksInteractive workbooks for the OHSU Data Science Institute, with Ted Laderas\n\n\n\nGuide\n\nReproducible research resourcesKnight Biostatistics Shared Resource\n\n\n\nApp\n\nNHANES data explorerShiny and learnr tools for exploratory analysis, with Ted Laderas\n\n\n\nNo matching items\n\n\nOther teaching\n\nOHSU School of Medicine: co-instructor for A Hands-On Introduction to RNA-seq (nano course, 2017) and lecturer in Introduction to Statistics for the MD Scholarly Projects course (2017).\nMentoring: BSTA 500 research and reading courses, MS comprehensive exam preparation, and MPH and MS student advising.\nHarvard School of Public Health, 2008–2012: co-instructor for Problem Solving in Advanced Statistics, and teaching assistant for courses in clinical trials, longitudinal data analysis, statistical genetics and statistical inference. Distinguished Teaching Award."
+    "text": "Online materials\n\n\n\nLessons\n\nRBootcampInteractive R lessons for beginners, with Ted Laderas\n\n\n\nWorkbooks\n\nData exploration learnr workbooksInteractive workbooks for the OHSU Data Science Institute, with Ted Laderas\n\n\n\nGuide\n\nReproducible research resourcesKnight Biostatistics Shared Resource\n\n\n\nApp\n\nNHANES data explorerShiny and learnr tools for exploratory analysis, with Ted Laderas and Thomas Frohwein\n\n\n\nNo matching items\n\n\nOther teaching\n\nOHSU School of Medicine: co-instructor for A Hands-On Introduction to RNA-seq (nano course, 2017) and lecturer in Introduction to Statistics for the MD Scholarly Projects course (2017).\nMentoring: BSTA 500 research and reading courses, MS comprehensive exam preparation, and MPH and MS student advising.\nHarvard School of Public Health, 2008–2012: co-instructor for Problem Solving in Advanced Statistics, and teaching assistant for courses in clinical trials, longitudinal data analysis, statistical genetics and statistical inference. Distinguished Teaching Award."
   },
   {
     "objectID": "shiny.html",
     "href": "shiny.html",
-    "title": "Shiny Apps",
+    "title": "Software and apps",
     "section": "",
-    "text": "See my github page for source code."
+    "text": "I build interactive apps and share code so that collaborators, students and other researchers can use methods directly, without writing the analysis themselves. Most are written in R with Shiny."
   },
   {
-    "objectID": "shiny.html#start---shiny-transcriptome-analysis-tool",
-    "href": "shiny.html#start---shiny-transcriptome-analysis-tool",
-    "title": "Shiny Apps",
-    "section": "START - Shiny Transcriptome Analysis Tool",
-    "text": "START - Shiny Transcriptome Analysis Tool\nSTART app allows users to upload their gene (or protein, miRNA, etc) expression data and interactively explore and visualize the data and analysis results. It provides simple analysis pipelines as well as the ability to visualize already analyzed data.\nkcvi.shinyapps.io/START\ngithub jminnier/STARTapp\nBioinformatics Publication\nNelson J, Sklenar J, Barnes AP, Minnier J (2016). The START App: A Web-Based RNAseq Analysis and Visualization Resource. Bioinformatics, btw624."
+    "objectID": "shiny.html#apps-and-tools",
+    "href": "shiny.html#apps-and-tools",
+    "title": "Software and apps",
+    "section": "Apps and tools",
+    "text": "Apps and tools\n\n\n\n\n\nSTART: Shiny Transcriptome Analysis Resource Tool\n\n\nUpload gene (or protein, miRNA, etc.) expression data and interactively explore and visualize the data and analysis results. Runs simple analysis pipelines or visualizes results you have already analyzed.\n\n\nOpen the appCodeBioinformatics 2017\n\n\n\n\n\n\n\nData equity regression app\n\n\nSimulated examples of common pitfalls in health equity analyses: post-attribute bias, omitted variable bias, disparity versus mechanism, effect modification and prediction model fairness. Move the sliders to see how the models respond. Companion to my talks on data equity in clinical research.\n\n\nOpen the appSlides\n\n\n\n\n\n\n\nA gRadual Introduction to Shiny\n\n\nOnline book and workshop that builds a Shiny app one step at a time. Written with Ted Laderas.\n\n\nRead the book\n\n\n\n\n\n\n\nNHANES data explorer\n\n\nShiny and learnr tools for exploratory analysis of NHANES data, with Ted Laderas and Thomas Frohwein (2019).\n\n\nSlides and tools\n\n\n\n\n\n\n\nFellow Ranking\n\n\nA Shiny app that implements a fellow ranking and matching algorithm developed for the OHSU Knight Cardiovascular Institute.\n\n\nOpen the appCode\n\n\n\nNo matching items"
   },
   {
-    "objectID": "shiny.html#fellow-ranking",
-    "href": "shiny.html#fellow-ranking",
-    "title": "Shiny Apps",
-    "section": "Fellow Ranking",
-    "text": "Fellow Ranking\nA shiny app to implement a fellow ranking/matching algorithm developed for OHSU Knight Cardiovascular Institute.\nkcvi.shinyapps.io/FellowRanking/\ngithub jminnier/fellow_ranking"
+    "objectID": "shiny.html#code",
+    "href": "shiny.html#code",
+    "title": "Software and apps",
+    "section": "Code",
+    "text": "Code\n\nPerturbation inference for regularized regression: code for the perturbation method in JASA 2015.\nTalks and teaching materials: slides and materials from talks and workshops.\nawesome-rstats: R packages and tricks I find useful.\nAll other code is on GitHub."
   },
   {
     "objectID": "publications.html",
@@ -130,7 +130,7 @@
     "href": "research.html#contributions",
     "title": "Research",
     "section": "Contributions",
-    "text": "Contributions\n\nStatistical methodology in risk prediction and high dimensional data analysis using machine learning approaches, including regularized regression and kernel machine methods.\nJASA 2011, JASA 2015, Biometrics 2019, JMLR 2020\nAnalysis of ‘omics’ data through genetic risk prediction and association of transcriptomic, proteomic, lipidomic, or metabolomic features with disease and treatment outcomes.\nBioinformatics 2017, Mol Cell Proteomics 2017, Sci Transl Med 2025\nGenetic risk prediction of cancer, including breast cancer risk validation in the Million Veteran Program.\nJCO Precision Oncology 2021, Health Equity 2023, Am J Hum Genet 2020\nCardiovascular disease risk factors, including lipid metabolism and atherosclerosis.\nCirculation Research 2016, JACC 2022, JAHA 2026\nData science approaches including interactive applications (R Shiny) and open-source software for dissemination of research.\nSTART App, data equity app, PeerJ 2017, software\n\nI share methods as software and interactive apps so that collaborators and other researchers can use them directly. All publications"
+    "text": "Contributions\n\nStatistical methodology in risk prediction and high dimensional data analysis using machine learning approaches, including regularized regression and kernel machine methods.\nJASA 2011, JASA 2015, Biometrics 2019, JMLR 2020\nAnalysis of ‘omics’ data through genetic risk prediction and association of transcriptomic, proteomic, lipidomic, or metabolomic features with disease and treatment outcomes.\nBioinformatics 2017, Mol Cell Proteomics 2017, Sci Transl Med 2025\nGenetic risk prediction of cancer, including breast cancer risk validation in the Million Veteran Program.\nJCO Precision Oncology 2021, Health Equity 2023, Am J Hum Genet 2020\nCardiovascular disease risk factors, including lipid metabolism and atherosclerosis.\nCirculation Research 2016, JACC 2022, JAHA 2026\nData science approaches including interactive applications (R Shiny) and open-source software for dissemination of research.\nSTART App, data equity app, gRadual Shiny book, software\n\nI share methods as software and interactive apps so that collaborators and other researchers can use them directly. All publications"
   },
   {
     "objectID": "research.html#selected-current-funding",
