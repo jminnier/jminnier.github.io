@@ -30,28 +30,28 @@
 - n: 70
   year: "2025"
   date: 2025-01-01
-  citation: "Barooni N, Chen A, Alaniz S, **Minnier J**, Louey S, Jonker S. Physiological response to fetal intravenous lipid emulsion in mid-gestation. (2025) *Clinical Science*, CS20256946."
+  citation: "Barooni N, Chen A, Alaniz S, **Minnier J**, Louey S, Jonker S. Physiological response to fetal intravenous lipid emulsion in mid-gestation. (2025) *Clinical Science*, 139(18), 997-1013."
   methods: false
   doi: "10.1042/cs20256946"
   path: https://doi.org/10.1042/cs20256946
 - n: 69
   year: "2025"
   date: 2025-01-01
-  citation: "Montoya Mira JL, Quentel A, Patel RK, Keith D, Sousa M, **Minnier J,** Kingston BR, David L, Esener SC, Sears RC, Lopez CD, Sheppard BC, Demirci U, Wong MH, Fischer JM. Early detection of pancreatic cancer by a high-throughput protease-activated nanosensor assay. (2025) *Science Translational Medicine*, **17**,eadq3110."
+  citation: "Montoya Mira JL, Quentel A, Patel RK, Keith D, Sousa M, **Minnier J**, Kingston BR, David L, Esener SC, Sears RC, Lopez CD, Sheppard BC, Demirci U, Wong MH, Fischer JM. Early detection of pancreatic cancer by a high-throughput protease-activated nanosensor assay. (2025) *Science Translational Medicine*, 17(785), eadq3110."
   methods: false
   doi: "10.1126/scitranslmed.adq3110"
   path: https://doi.org/10.1126/scitranslmed.adq3110
 - n: 68
   year: "2024"
   date: 2024-01-01
-  citation: "Raber J, Chaudhari M, De la Torre A, Holden S, Kessler K, Glaeser B, Lenarczyk M, Leonard SW, Borg A, Kwok A, Patel C, Kronenberg A, Olsen CM, Willey JS, Morre J, Choi J, Stevens JF, Bobe G, **Minnier J**, Baker J Effects of 5-ion 6-beam sequential irradiation in the presence and absence of hindlimb or control hindlimb unloading on behavioral performances and plasma metabolic pathways of Fischer 344 rats. (2024) *Frontiers in Physiology* (November 13, 2024)."
+  citation: "Raber J, Chaudhari M, De la Torre A, Holden S, Kessler K, Glaeser B, Lenarczyk M, Leonard SW, Borg A, Kwok A, Patel C, Kronenberg A, Olsen CM, Willey JS, Morre J, Choi J, Stevens JF, Bobe G, **Minnier J**, Baker J. Effects of 5-ion 6-beam sequential irradiation in the presence and absence of hindlimb or control hindlimb unloading on behavioral performances and plasma metabolic pathways of Fischer 344 rats. (2024) *Frontiers in Physiology*, 15, 1486767."
   methods: false
   doi: "10.3389/fphys.2024.1486767"
   path: https://doi.org/10.3389/fphys.2024.1486767
 - n: 67
   year: "2024"
   date: 2024-01-01
-  citation: "Vermehren-Schmaedick A, Peto M, Wagoner W, Chiotti K, Ramsey E, Wang X, **Minnier J**, Sears R, Spellman P, Luoh SW. (2024) Mutation of SIVA, a candidate metastasis gene identified from clonally related bilateral breast cancers, promotes breast cancer cell spread in vitro and in vivo. *PLOS One*. 19 (5), e0302856."
+  citation: "Vermehren-Schmaedick A, Peto M, Wagoner W, Chiotti K, Ramsey E, Wang X, Rakshe S, **Minnier J**, Sears R, Spellman P, Luoh SW. (2024) Mutation of SIVA, a candidate metastasis gene identified from clonally related bilateral breast cancers, promotes breast cancer cell spread in vitro and in vivo. *PLOS One*. 19 (5), e0302856."
   methods: false
   doi: "10.1371/journal.pone.0302856"
   path: https://doi.org/10.1371/journal.pone.0302856
@@ -65,7 +65,7 @@
 - n: 65
   year: "2024"
   date: 2024-01-01
-  citation: "Raber J, Holden S, Kessler K, Glaeser B, McQuesten C, Chaudhari M, Stenzel F, Lenarczyk M, Leonard SW, Morre J, Choi J, Kronenberg A, Borg A, Kowk A, Stevens JF, Olsen C, Willey JS, Bobe G, **Minnier J**, Baker J. (2024) Effects of photon irradiation in the presence and absence of hindlimb unloading on behavioral performance and metabolic pathways in plasma of Fischer rats. *Frontiers in Physiology.*."
+  citation: "Raber J, Holden S, Kessler K, Glaeser B, McQuesten C, Chaudhari M, Stenzel F, Lenarczyk M, Leonard SW, Morre J, Choi J, Kronenberg A, Borg A, Kowk A, Stevens JF, Olsen C, Willey JS, Bobe G, **Minnier J**, Baker J. (2024) Effects of photon irradiation in the presence and absence of hindlimb unloading on behavioral performance and metabolic pathways in plasma of Fischer rats. *Frontiers in Physiology*, 14, 1316186."
   methods: false
   doi: "10.3389/fphys.2023.1316186"
   path: https://doi.org/10.3389/fphys.2023.1316186
@@ -79,7 +79,7 @@
 - n: 63
   year: "2023"
   date: 2023-01-01
-  citation: "Kendall TJ, Jimenez-Ramos M, Turner F, Ramachandran P, **Minnier J**, McColgan MD, Ellis H, Dunbar DR, Kohnen G, Konanahalli P, Oien K, Bandiera L, Menolascina F, Juncker-Jensen A, Alexander D, Mayor C, Guha IN, Fallowfield JA. (2023) An integrated gene-to-outcome multimodal database for metabolic dysfunction-associated steatotic liver disease. *Nature Medicine*, 29, 2939–2953."
+  citation: "Kendall TJ, Jimenez-Ramos M, Turner F, Ramachandran P, **Minnier J**, McColgan MD, Alam M, Ellis H, Dunbar DR, Kohnen G, Konanahalli P, Oien K, Bandiera L, Menolascina F, Juncker-Jensen A, Alexander D, Mayor C, Guha IN, Fallowfield JA. (2023) An integrated gene-to-outcome multimodal database for metabolic dysfunction-associated steatotic liver disease. *Nature Medicine*, 29, 2939–2953."
   methods: false
   doi: "10.1038/s41591-023-02602-2"
   path: https://doi.org/10.1038/s41591-023-02602-2
@@ -128,7 +128,7 @@
 - n: 56
   year: "2022"
   date: 2022-01-01
-  citation: "Broberg CS, van Dissel A, **Minnier J**, Aboulhosn J, Kauling RM, Earing M, … Cramer J, Kutty S, Opotowsky AR. (2022) Long-term outcomes of transposition of the great arteries after atrial switch operation. *Journal of the American College of Cardiology,* 80 (10), 951-963."
+  citation: "Broberg CS, van Dissel AC, **Minnier J**, Aboulhosn J, Kauling RM, Ginde S, … Wong JH, Kutty S, Opotowsky AR. (2022) Long-term outcomes of transposition of the great arteries after atrial switch operation. *Journal of the American College of Cardiology,* 80 (10), 951-963."
   methods: false
   doi: "10.1016/j.jacc.2022.06.020"
   path: https://doi.org/10.1016/j.jacc.2022.06.020
@@ -142,7 +142,7 @@
 - n: 54
   year: "2022"
   date: 2022-01-01
-  citation: "Cao J, **Minnier J**, Liu H, Lyon Scott KL, Reddy AP, Wilmarth PA, David LL, Barnes AP, Grafe MR, Kaul S, Alkayed NJ, Davis CM. (2022) Proteomic profiling of concurrently isolated primary microvascular endothelial cells, pericytes, and vascular smooth muscle cells from adult mouse heart. *Scientific Reports*, in press."
+  citation: "Cao Z, **Minnier J**, Liu L, Lyon Scott KL, Reddy AP, Wilmarth PA, David LL, Barnes AP, Grafe MR, Kaul S, Alkayed NJ, Davis CM. (2022) Proteomic profiling of concurrently isolated primary microvascular endothelial cells, pericytes, and vascular smooth muscle cells from adult mouse heart. *Scientific Reports*, 12(1), 8835."
   methods: false
   doi: "10.1038/s41598-022-12749-6"
   path: https://doi.org/10.1038/s41598-022-12749-6
@@ -156,7 +156,7 @@
 - n: 52
   year: "2022"
   date: 2022-01-01
-  citation: "Tassi Yunga S, Gower A, Melrose A, Fitzgerald M, Rajendran A, Lusardi T, Armstrong R, **Minnier J**, Jordan K, McCarty O, David L, Wilmarth P, Reddy A, Aslan J. (2022) Effects of ex vivo blood anticoagulation and preanalytical processing time on the proteome content of platelets. Journal of Thrombosis and Haemostasis: JTH. 2022 Mar."
+  citation: "Tassi Yunga S, Gower A, Melrose A, Fitzgerald M, Rajendran A, Lusardi T, Armstrong R, **Minnier J**, Jordan K, McCarty O, David L, Wilmarth P, Reddy A, Aslan J. (2022) Effects of ex vivo blood anticoagulation and preanalytical processing time on the proteome content of platelets. *Journal of Thrombosis and Haemostasis*, 20(6), 1437-1450."
   methods: false
   doi: "10.1111/jth.15694"
   path: https://doi.org/10.1111/jth.15694
@@ -170,7 +170,7 @@
 - n: 50
   year: "2021"
   date: 2021-01-01
-  citation: "Cooper S, Wilmarth PA, Cunliffe JM, Klimek J, Yunga ST, **Minnier J,** Reddy A, David L, Aslan J. (2021) Platelet proteome dynamics in hibernating 13-lined ground squirrels. *Physiological Genomics,* 53 (11), 473-485."
+  citation: "Cooper S, Wilmarth PA, Cunliffe JM, Klimek J, Pang J, Tassi Yunga S, **Minnier J**, Reddy A, David L, Aslan J. (2021) Platelet proteome dynamics in hibernating 13-lined ground squirrels. *Physiological Genomics,* 53 (11), 473-485."
   methods: false
   doi: "10.1152/physiolgenomics.00078.2021"
   path: https://doi.org/10.1152/physiolgenomics.00078.2021
@@ -191,7 +191,7 @@
 - n: 47
   year: "2021"
   date: 2021-01-01
-  citation: "*Higgins-Tejera C*, **Minnier J**, Fazio S, Safford MM, Colantonio LD, Irvin MR, Howard V, Zakai NA, Pamir N. (2021) High triglyceride to HDL cholesterol ratio is associated with increased coronary heart disease among White but not Black adults. *American Journal of Preventive Cardiology*, 100198."
+  citation: "*Higgins-Tejera C*, **Minnier J**, Fazio S, Safford MM, Colantonio LD, Irvin MR, Howard V, Zakai NA, Pamir N. (2021) High triglyceride to HDL cholesterol ratio is associated with increased coronary heart disease among White but not Black adults. *American Journal of Preventive Cardiology*, 7, 100198."
   methods: false
   doi: "10.1016/j.ajpc.2021.100198"
   path: https://doi.org/10.1016/j.ajpc.2021.100198
@@ -212,14 +212,14 @@
 - n: 44
   year: "2021"
   date: 2021-01-01
-  citation: "Le DE, Garcia-Jaramillo M, Bobe G, Magana AA, Vaswani A, **Minnier J**, Jump DB, Rinkevich D, Alkayed NJ, Maier CS, Kaul S. (2021) Plasma oxylipins: a potential risk assessment tool in atherosclerotic coronary artery disease. *Frontiers in Cardiovascular Medicine*, 8, 257."
+  citation: "Le DE, Garcia-Jaramillo M, Bobe G, Magana AA, Vaswani A, **Minnier J**, Jump DB, Rinkevich D, Alkayed NJ, Maier CS, Kaul S. (2021) Plasma oxylipins: a potential risk assessment tool in atherosclerotic coronary artery disease. *Frontiers in Cardiovascular Medicine*, 8, 645786."
   methods: false
   doi: "10.3389/fcvm.2021.645786"
   path: https://doi.org/10.3389/fcvm.2021.645786
 - n: 43
   year: "2020"
   date: 2020-01-01
-  citation: "Plubell DL, Fenton AM, Rosario S, Bergstrom P, Wilmarth PA, Clark WM, Zakai NA, Quinn JF, **Minnier J**, Alkayed N, Fazio S, Pamir N. (2020) High-density lipoprotein carries markers that track with recovery from stroke. *Circulation Research*. 2020 Aug 26."
+  citation: "Plubell DL, Fenton AM, Rosario S, Bergstrom P, Wilmarth PA, Clark WM, Zakai NA, Quinn JF, **Minnier J**, Alkayed N, Fazio S, Pamir N. (2020) High-density lipoprotein carries markers that track with recovery from stroke. *Circulation Research*, 127(10), 1274-1287."
   methods: false
   doi: "10.1161/circresaha.120.316526"
   path: https://doi.org/10.1161/circresaha.120.316526
@@ -233,21 +233,21 @@
 - n: 41
   year: "2020"
   date: 2020-01-01
-  citation: "Babur O, Melrose A, Cunliffe J, Klimek J, Pang J, Sepp AL, Zilberman-Rudenko J, Yunga ST, Zheng T, Parra-Izquierdo I, **Minnier J**, McCarty O, Demir E, Reddy A, Wilmarth P, David L, Aslan J. (2020) Phosphoproteomic quantitation and causal analysis reveal pathways in GPVI/ITAM-mediated platelet activation programs. *Blood*. 2020 Jul 8."
+  citation: "Babur O, Melrose A, Cunliffe J, Klimek J, Pang J, Sepp AL, Zilberman-Rudenko J, Yunga ST, Zheng T, Parra-Izquierdo I, **Minnier J**, McCarty O, Demir E, Reddy A, Wilmarth P, David L, Aslan J. (2020) Phosphoproteomic quantitation and causal analysis reveal pathways in GPVI/ITAM-mediated platelet activation programs. *Blood*, 136(20), 2346-2358."
   methods: false
   doi: "10.1182/blood.2020005496"
   path: https://doi.org/10.1182/blood.2020005496
 - n: 40
   year: "2020"
   date: 2020-01-01
-  citation: "Harrington CA, Fei SS, **Minnier J**, Carbone L, Searles R, Davis B, Ogle K, Planck SR, Rosenbaum JT, Choi D. (2020) RNA-Seq of human whole blood: Evaluation of globin RNA depletion on Ribo-Zero library method. *Scientific Reports*, 10 (1) 1-12."
+  citation: "Harrington CA, Fei SS, **Minnier J**, Carbone L, Searles R, Davis B, Ogle K, Planck SR, Rosenbaum JT, Choi D. (2020) RNA-Seq of human whole blood: Evaluation of globin RNA depletion on Ribo-Zero library method. *Scientific Reports*, 10(1), 6271."
   methods: false
   doi: "10.1038/s41598-020-62801-6"
   path: https://doi.org/10.1038/s41598-020-62801-6
 - n: 39
   year: "2020"
   date: 2020-01-01
-  citation: "Mahmood T, **Minnier J**, Ito M, Li H, Koren A, Kam IW, Fazio S, Shapiro MD. (2020) Discordant Responses of Plasma Low-Density Lipoprotein-Cholesterol and Lipoprotein(a) to Alirocumab: A Pooled Analysis from 10 ODYSSEY Phase 3 Studies. *European Journal of Preventive Cardiology*,."
+  citation: "Mahmood T, **Minnier J**, Ito M, Li H, Koren A, Kam IW, Fazio S, Shapiro MD. (2020) Discordant Responses of Plasma Low-Density Lipoprotein-Cholesterol and Lipoprotein(a) to Alirocumab: A Pooled Analysis from 10 ODYSSEY Phase 3 Studies. *European Journal of Preventive Cardiology*, 28(8), 816-822."
   methods: false
   doi: "10.1177/2047487320915803"
   path: https://doi.org/10.1177/2047487320915803
@@ -287,7 +287,7 @@
 - n: 33
   year: "2020"
   date: 2020-01-01
-  citation: "Yadava M, Le DE, Dykan IV, Nugent M, Ammi AY, Giraud D, Zhao Y, **Minnier J**, Kaul S. (2020) Therapeutic Ultrasound Improves Myocardial Blood Flow and Reduces Infarct Size in a Canine Model of Coronary Microthromboembolism. *JASE* *Journal of the American Society of Echocardiography*, 33(2), 234-246."
+  citation: "Yadava M, Le DE, Dykan IV, Grafe MR, Nugent M, Ammi AY, Giraud D, Zhao Y, **Minnier J**, Kaul S. (2020) Therapeutic Ultrasound Improves Myocardial Blood Flow and Reduces Infarct Size in a Canine Model of Coronary Microthromboembolism. *JASE* *Journal of the American Society of Echocardiography*, 33(2), 234-246."
   methods: false
   doi: "10.1016/j.echo.2019.09.011"
   path: https://doi.org/10.1016/j.echo.2019.09.011
@@ -371,7 +371,7 @@
 - n: 21
   year: "2018"
   date: 2018-01-01
-  citation: "Chen CY, Lee PH, Castro VM, **Minnier J**, Murphy SN, Gainer V, Cai T, Jones I, Pato C, Landen M, Sklar P, Perlis R, Smoller JW. (2018) Genetic validation of bipolar disorder identified by automated phenotyping using electronic health records. *Translational Psychiatry.* 8(1):86."
+  citation: "Chen CY, Lee PH, Castro VM, **Minnier J**, Charney AW, Stahl EA, Ruderfer DM, Murphy SN, Gainer V, Cai T, Jones I, Pato CN, Pato MT, Landen M, Sklar P, Perlis R, Smoller JW. (2018) Genetic validation of bipolar disorder identified by automated phenotyping using electronic health records. *Translational Psychiatry.* 8(1):86."
   methods: false
   doi: "10.1038/s41398-018-0133-7"
   path: https://doi.org/10.1038/s41398-018-0133-7
@@ -385,7 +385,7 @@
 - n: 19
   year: "2018"
   date: 2018-01-01
-  citation: "Slupe AM, **Minnier J**, Raitt MH, Zarraga IGE, MacMurdy KS, Jessel PM. (2018) Dexmedetomidine sedation for paroxysmal supraventricular tachycardia ablation is not associated with alteration of arrhythmia inducibility. *Anesthesia & Analgesia*. 2018 Apr 11."
+  citation: "Slupe AM, **Minnier J**, Raitt MH, Zarraga IGE, MacMurdy KS, Jessel PM. (2018) Dexmedetomidine sedation for paroxysmal supraventricular tachycardia ablation is not associated with alteration of arrhythmia inducibility. *Anesthesia & Analgesia*, 129(6), 1529-1535."
   methods: false
   doi: "10.1213/ane.0000000000003359"
   path: https://doi.org/10.1213/ane.0000000000003359
@@ -455,7 +455,7 @@
 - n: 9
   year: "2017"
   date: 2017-01-01
-  citation: "Plubell DL, Wilmarth PA, Zhao Y, Fenton AM, **Minnier J**, Reddy AP, Klimek J, Yang X, David L, Pamir N. (2017) Extended multiplexing of TMT labeling reveals age and high fat diet specific proteome changes in mouse epididymal adipose tissue. *Molecular and Cellular Proteomics*, 16 (5), 873-890."
+  citation: "Plubell DL, Wilmarth PA, Zhao Y, Fenton AM, **Minnier J**, Reddy AP, Klimek J, Yang X, David L, Pamir N. (2017) Extended Multiplexing of Tandem Mass Tags (TMT) Labeling Reveals Age and High Fat Diet Specific Proteome Changes in Mouse Epididymal Adipose Tissue. *Molecular and Cellular Proteomics*, 16 (5), 873-890."
   methods: false
   doi: "10.1074/mcp.m116.065524"
   path: https://doi.org/10.1074/mcp.m116.065524
@@ -483,7 +483,7 @@
 - n: 5
   year: "2014"
   date: 2014-01-01
-  citation: "Castro V, **Minnier J**, Murphy SN, Kohane I, Churchill S, Gainer V, Cai T, Dai Y, Block S, Nadal-Vicens M, Pollastri A, Rosenquist JN, Hirschberg A, Goryachev S, Sklar P, Perlis R, Smoller J. (2014). Validation of Electronic Health Record Phenotyping of Bipolar Disorder Cases and Controls. *The American Journal of Psychiatry*,172(4); 363-372."
+  citation: "Castro V, **Minnier J**, Murphy SN, Kohane I, Churchill S, Gainer V, Cai T, Hoffnagle AG, Dai Y, Block S, Weill SR, Nadal-Vicens M, Pollastri A, Rosenquist JN, Goryachev S, Öngür D, Sklar P, Perlis R, Smoller J. (2014). Validation of Electronic Health Record Phenotyping of Bipolar Disorder Cases and Controls. *The American Journal of Psychiatry*,172(4); 363-372."
   methods: false
   doi: "10.1176/appi.ajp.2014.14030423"
   path: https://doi.org/10.1176/appi.ajp.2014.14030423
