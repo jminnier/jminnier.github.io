@@ -97,7 +97,7 @@ Long-running collaborations on lipids and heart disease, leukemia trials and can
 ::: {.wrap .section}
 ## Work with me
 
-[OHSU investigators can request biostatistics support for grants, trials and analyses through the [Cancer Data Science Shared Resource](https://www.ohsu.edu/knight-cancer-institute/cancer-data-science-shared-resource) intake form. For methods collaborations, email me a short description of the question and the data. [More about collaborating](collaborate.qmd)]{.lead-line}
+[OHSU investigators can request biostatistics support for grants, trials and analyses through the [Cancer Data Science Shared Resource](https://www.ohsu.edu/knight-cancer-institute/cancer-data-science-shared-resource) intake form. For methods collaborations or consulting requests, email me a short description of the question and the data. [More about collaborating](collaborate.qmd)]{.lead-line}
 
 ::: {.btns}
 [Request CDSSR support](https://www.ohsu.edu/knight-cancer-institute/cancer-data-science-shared-resource){.primary}
